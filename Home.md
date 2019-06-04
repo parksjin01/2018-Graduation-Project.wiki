@@ -14,3 +14,6 @@
 #### What we provide?
 > Find difficult words automatically, based on gaze pattern  
 > Split long sentences so that student can read more conveniently  
+
+#### Main page
+![](https://github.com/parksjin01/2018-Graduation-Project/blob/master/main.png)
