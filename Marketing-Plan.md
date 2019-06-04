@@ -1,2 +1,2 @@
 # SWOT analysis
-![](/Users/ock/Desktop/SWOT.png)
+![screensh](/Users/ock/Desktop/SWOT.png)
