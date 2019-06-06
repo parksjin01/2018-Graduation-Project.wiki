@@ -1,0 +1,8 @@
+- OS: Macos Mojave, Unbuntu 16.04, Window 10
+- Python version: 2.7
+- Docker version: 17.09
+    - pdf2htmlex image is required
+- Stanfold parser version: 3.9
+- python package list
+    - NLTK
+    - Flask
