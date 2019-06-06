@@ -3,7 +3,7 @@
 1. First install pdf2htmlex open source with docker    
     [Repository for pdf2htmlex](https://github.com/coolwanglu/pdf2htmlEX)
 
-2. Need to install stanfold parser explicitly
+2. Need to install stanfold parser explicitly  
     [This site](https://nlp.stanford.edu/software/lex-parser.shtml) will help to install stanford parser
 
 3. Download source code from github
